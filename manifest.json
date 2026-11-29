@@ -1,27 +1,23 @@
 {
-  "name": "SaldoKu - Catat Duit 10 Detik",
+  "name": "SaldoKu",
   "short_name": "SaldoKu",
-  "description": "Catat Duit 10 Detik",
-  "id": "/",
-  "start_url": "./index.html",
-  "scope": "./",
+  "description": "Catat saldo & prediksi keuangan",
+  "start_url": "/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#0f1e3a",
-  "theme_color": "#0f1e3a",
-  "lang": "id",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "icon.png",
-      "sizes": "192x192",
+      "src": "/icon.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon.png",
+      "src": "/icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "maskable"
     }
   ]
 }
