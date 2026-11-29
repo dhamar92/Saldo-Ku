@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0f172a">
 <title>SaldoKu - Catat Duit 10 Detik</title>
 <style>
   *{box-sizing:border-box; font-family:system-ui, -apple-system, sans-serif; margin:0; padding:0}
@@ -870,6 +872,11 @@ function render(){
   updatePrediksi();
 }
 render();
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js');
+  }
 </script>
 </body>
 </html>
